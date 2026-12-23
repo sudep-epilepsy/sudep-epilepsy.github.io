@@ -1,3 +1,5 @@
 node_modules/
 dist/
 .gh-config/
+.gh-cache/
+node_modules
